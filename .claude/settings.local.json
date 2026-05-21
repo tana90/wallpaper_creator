@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(swift gen_test_images.swift)",
+      "Bash(./.build/release/wallpaper-creator --light /tmp/wp_light.png --dark /tmp/wp_dark.png --output /tmp/dynamic.heic)",
+      "Bash(swift build *)",
+      "Bash(swift verify.swift)",
+      "Bash(./.build/release/wallpaper-creator -l /tmp/src16.png -d /tmp/wp_dark.png -o /tmp/dynamic16.heic)",
+      "Bash(./.build/release/wallpaper-creator -l /tmp/wp_light.png -d /tmp/wp_dark.png -o /tmp/dynamic8.heic --no-deep-color)",
+      "Bash(./.build/release/wallpaper-creator *)",
+      "Bash(sips -g all /Users/tana/Developer/wallpaper-creator/Wallpaper.heic)",
+      "Bash(swift quality_probe.swift)",
+      "Bash(rm -f /tmp/_probe_*.heic)"
+    ]
+  }
+}

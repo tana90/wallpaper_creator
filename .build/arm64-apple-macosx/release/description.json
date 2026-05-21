@@ -1,0 +1,288 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.wallpaper-creator-arm64-apple-macosx-release.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build/sources",
+      "importPath" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/Sources/wallpaper-creator/Options.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/Sources/wallpaper-creator/WallpaperBuilder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/Sources/wallpaper-creator/WallpaperError.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/Sources/wallpaper-creator/main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "wallpaper_creator",
+      "moduleOutputPath" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/Modules/wallpaper_creator.swiftmodule",
+      "objects" : [
+        "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build/Options.swift.o",
+        "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build/WallpaperBuilder.swift.o",
+        "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build/WallpaperError.swift.o",
+        "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build/main.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx12.0",
+        "-whole-module-optimization",
+        "-num-threads",
+        "10",
+        "-serialize-diagnostics",
+        "-O",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "wallpaper_creator_main",
+        "-swift-version",
+        "6",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "wallpaper_creator"
+      ],
+      "outputFileMapPath" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build/Options.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build/WallpaperBuilder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build/WallpaperError.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/Modules/wallpaper_creator.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/tana/Developer/wallpaper-creator/Sources/wallpaper-creator/Options.swift",
+        "/Users/tana/Developer/wallpaper-creator/Sources/wallpaper-creator/WallpaperBuilder.swift",
+        "/Users/tana/Developer/wallpaper-creator/Sources/wallpaper-creator/WallpaperError.swift",
+        "/Users/tana/Developer/wallpaper-creator/Sources/wallpaper-creator/main.swift"
+      ],
+      "tempsPath" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build",
+      "wholeModuleOptimization" : true
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "wallpaper_creator" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "wallpaper_creator",
+      "-package-name",
+      "wallpaper_creator",
+      "-c",
+      "/Users/tana/Developer/wallpaper-creator/Sources/wallpaper-creator/Options.swift",
+      "/Users/tana/Developer/wallpaper-creator/Sources/wallpaper-creator/WallpaperBuilder.swift",
+      "/Users/tana/Developer/wallpaper-creator/Sources/wallpaper-creator/WallpaperError.swift",
+      "/Users/tana/Developer/wallpaper-creator/Sources/wallpaper-creator/main.swift",
+      "-I",
+      "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/Modules",
+      "-target",
+      "arm64-apple-macosx12.0",
+      "-whole-module-optimization",
+      "-num-threads",
+      "10",
+      "-serialize-diagnostics",
+      "-O",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "wallpaper_creator_main",
+      "-swift-version",
+      "6",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "wallpaper_creator",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "wallpaper_creator" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"
+    },
+    "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper-creator.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build/Options.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build/WallpaperBuilder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build/WallpaperError.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build/main.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper-creator.product/Objects.LinkFileList"
+    },
+    "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/Sources/wallpaper-creator/Options.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/Sources/wallpaper-creator/WallpaperBuilder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/Sources/wallpaper-creator/WallpaperError.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tana/Developer/wallpaper-creator/Sources/wallpaper-creator/main.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/tana/Developer/wallpaper-creator/.build/arm64-apple-macosx/release/wallpaper_creator.build/sources"
+    }
+  }
+}
